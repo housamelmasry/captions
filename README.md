@@ -21,7 +21,7 @@ echo ".env" >> .gitignore
 
 ## For Each Video
 
-1. In QuickTime Player, choose File ← Export As ← Audio Only, then save the file in the `captions` folder.
+1. In QuickTime Player, choose File -> Export As -> Audio Only, then save the file in the `captions` folder.
 2. Run the script (replace `audio.m4a` with your file name):
 
 ```bash
@@ -31,10 +31,10 @@ node --env-file=.env captions.mjs audio.m4a
 
 ## Output
 
-| File | Usage | Unit |
-| --- | --- | --- |
-| `captions.json` | Remotion | Milliseconds |
-| `transcript.json` | HyperFrames | Seconds |
+| File              | Usage       | Unit         |
+| ----------------- | ----------- | ------------ |
+| `captions.json`   | Remotion    | Milliseconds |
+| `transcript.json` | HyperFrames | Seconds      |
 
 Both files are overwritten each time. Move or rename them before processing the next video.
 
@@ -51,12 +51,11 @@ npx hyperframes transcribe transcript.json
 
 ## Troubleshooting
 
-| Problem | Solution |
-| --- | --- |
-| `SyntaxError` with a `curl` line | A command was pasted into the script. Remove it with: `sed -i '' '/^curl /,$d' captions.mjs` |
-| `bad option: --env-file` | Update Node.js |
-| `401` | The key in `.env` is incorrect or has been revoked |
-| `413` | The file is larger than 25 MB; reduce its size |
+| Problem                  | Solution                                           |
+| ------------------------ | -------------------------------------------------- |
+| `bad option: --env-file` | Update Node.js                                     |
+| `401`                    | The key in `.env` is incorrect or has been revoked |
+| `413`                    | The file is larger than 25 MB; reduce its size     |
 
 Reduce the file size (requires FFmpeg):
 
