@@ -1,0 +1,6 @@
+.env
+node_modules/
+.DS_Store
+
+captions.json
+transcript.json
