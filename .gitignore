@@ -4,3 +4,15 @@ node_modules/
 
 captions.json
 transcript.json
+
+# Audio files
+*.m4a
+*.mp3
+*.wav
+*.aac
+*.flac
+*.ogg
+*.opus
+*.wma
+*.aiff
+*.aif
