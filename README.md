@@ -62,5 +62,3 @@ Reduce the file size (requires FFmpeg):
 ```bash
 ffmpeg -i audio.m4a -ac 1 -ar 16000 -b:a 64k audio.mp3
 ```
-
-**Never paste the key into a chat or upload `.env` to Git.**
